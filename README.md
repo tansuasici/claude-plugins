@@ -1,6 +1,6 @@
 # tansuasici Claude Code plugins
 
-One marketplace for four discipline kits. Adding it installs nothing; you
+One marketplace for five discipline kits. Adding it installs nothing; you
 pick the kits you want.
 
 ```
